@@ -217,6 +217,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/kartikrajput67/75DaysLeetcodeChallange/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/kartikrajput67/75DaysLeetcodeChallange/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/kartikrajput67/75DaysLeetcodeChallange/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/kartikrajput67/75DaysLeetcodeChallange/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -376,6 +377,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/kartikrajput67/75DaysLeetcodeChallange/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/kartikrajput67/75DaysLeetcodeChallange/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/kartikrajput67/75DaysLeetcodeChallange/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/kartikrajput67/75DaysLeetcodeChallange/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
