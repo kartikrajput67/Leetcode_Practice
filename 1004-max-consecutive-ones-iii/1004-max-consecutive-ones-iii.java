@@ -6,7 +6,7 @@ class Solution {
         int i=0,j=0;
         while(j<n){
             if(nums[j] == 0) zeroCount++;
-            while(zeroCount > k){
+            if(zeroCount > k){
                 if(nums[i] == 0) zeroCount--;
                 i++;
             }
