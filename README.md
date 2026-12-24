@@ -439,6 +439,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0013-roman-to-integer](https://github.com/kartikrajput67/75DaysLeetcodeChallange/tree/main/0013-roman-to-integer/) | Easy |
 | [0070-climbing-stairs](https://github.com/kartikrajput67/75DaysLeetcodeChallange/tree/main/0070-climbing-stairs/) | Easy |
+| [0319-bulb-switcher](https://github.com/kartikrajput67/75DaysLeetcodeChallange/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kartikrajput67/75DaysLeetcodeChallange/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/kartikrajput67/75DaysLeetcodeChallange/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/kartikrajput67/75DaysLeetcodeChallange/tree/main/0486-predict-the-winner/) | Medium |
@@ -702,4 +703,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3934-smallest-unique-subarray](https://github.com/kartikrajput67/75DaysLeetcodeChallange/tree/main/3934-smallest-unique-subarray/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/kartikrajput67/75DaysLeetcodeChallange/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
